@@ -73,7 +73,7 @@
       {% if site.max_author_limit and author_array_size > site.max_author_limit %}
         {% assign author_array_limit = site.max_author_limit %}
       {% endif %}
-      {% if entry.key == 'ren2026energy' %}
+      {% if entry.key == 'ren2026energy' or entry.key == 'lyu2025auto' %}
         {% assign author_array_limit = 4 %}
       {% endif %}
 
@@ -200,11 +200,13 @@
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
-      {{ periodical | strip }}
+      {{ periodical | strip }}{% if entry.key == 'zhao2027alter' %} ({{ entry.note | strip }}){% endif %}
     </div>
+    {% unless entry.key == 'zhao2027alter' %}
     <div class="periodical">
       {{ entry.note | strip }}
     </div>
+    {% endunless %}
 
     <!-- Links/Buttons -->
     <div class="links">
