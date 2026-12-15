@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Serve as PC member for SIGIR 2027
+Serve as PC member for SIGIR 2027.
