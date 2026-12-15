@@ -24,8 +24,4 @@ nav_order: 5
 - IEEE Systems Journal
 - IEEE Transactions on Vehicular Technology (TVT)
 - ACM Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)
-- KDD
-- NeurIPS
-- SIGIR
-- INFOCOM
-- etc.
+- KDD, NeurIPS, SIGIR, INFOCOM, etc.
